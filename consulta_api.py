@@ -63,3 +63,5 @@ try:
 
 except requests.exceptions.HTTPError:
     print("Erro na requisição!")
+
+# Testando o fluxo de versionamento do Git
